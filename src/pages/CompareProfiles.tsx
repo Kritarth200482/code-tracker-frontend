@@ -554,9 +554,7 @@ const CompareProfiles: React.FC = () => {
 
       {renderComparisonSection()}
       {/* Footer */}
-      <div className="text-center py-4 text-gray-600">
-        Made by Kritarth Srivastava
-      </div>
+
     </div>
   );
 };
